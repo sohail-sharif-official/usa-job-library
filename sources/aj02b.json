@@ -1,0 +1,45 @@
+{
+  "provider": "RapidAPI · Active Jobs DB",
+  "snapshot_date": "2026-12-02",
+  "original_file": "2026-12-02_AJ2/active_raw.json",
+  "original_response_sha256": "71b649a564f9a372d852f4d9ad22d02e1dd84c0946ee3122622eddf5fb5b82b0",
+  "original_response_rows": 2,
+  "note": "Only original API rows referenced by the 500-job library are included. Fields are limited to job identity, role, description and location evidence.",
+  "records": [
+    {
+      "original_row": 1,
+      "api_record": {
+        "id": 2496280650,
+        "url": "https://careers.avalara.com/careers-home/jobs/17252",
+        "title": "AI GTM Systems Engineer",
+        "organization": "Avalara",
+        "date_posted": "2026-12-01T21:09:00",
+        "locations_derived": [
+          "Durham, North Carolina, United States"
+        ],
+        "countries_derived": [
+          "United States"
+        ],
+        "ai_work_arrangement": "Remote Solely",
+        "ai_remote_location": [
+          "North Carolina, United States"
+        ],
+        "employment_type": [
+          "FULL_TIME"
+        ],
+        "salary": {
+          "@type": "MonetaryAmount",
+          "currency": "USD",
+          "value": {
+            "@type": "QuantitativeValue",
+            "value": 0,
+            "minValue": 0,
+            "maxValue": 0,
+            "unitText": "YEAR"
+          }
+        },
+        "description_text": "What You'll Do\n\nYou will lead the buildout of a new AI operating function within Sales Development, bringing the latest AI development directly into our go-to-market engine\nYou will join Avalara's mission to automate global tax compliance by helping our Sales Development organization move to a blended model where humans and AI agents work together.\nCreate AI-driven workflows and digital agents that support the full pipeline lifecycle: pipeline creation, pipeline protection, pipeline recycling, and reporting automation.\nPartner with Sales Development leadership, RevOps, Marketing Ops, Enablement, AI/engineering teams, and managers to translate messy revenue workflows into scalable processes.\nLead the operating rhythm, performance inspection, QA standards, and continuous improvement of AI-supported Sales Development motion\nThis role reports into the Senior Director, Strategic Initiatives and work remotely in North Carolina.\n#LI-Remote-North Carolina\n \n\nWhat Your Responsibilities Will Be\n\nYou will build and manage the operating model for AI-supported Sales Development workflows, defining which are human-owned, AI-owned, or hybrid.\nCreate AI agents, running recurring performance reviews and inspecting their output, accuracy, quality, and influence.\nEstablish escalation rules for when AI agents should hand work to human SDRs, managers, RevOps, or Sales.\nImplement AI governance and quality assurance standards to prevent false personalization, incorrect routing, or confusing buyer experiences.\nRoute recycled records and define re-entry rules in partnership with RevOps and Sales Development leaders.\nAutomate weekly roll-up reporting for leadership and create drafts of readouts, identifying trends, pacing gaps, and coaching opportunities.\n\nWhat You'll Need to be Successful\n\nYou will have at least 6 years experience with management or operational leadership experience in Sales Development, Revenue Operations, Sales Operations, Marketing Operations, or GTM strategy.\nExperience with AI tools, workflow automation, prompt design, or agent-based systems, balanced with a focus on measurable revenue impact.\nExperience with Sales Development motions, funnel management, lead routing, sequencing, and pipeline conversion.\nExperience working with CRM and sales engagement systems such as Salesforce, Outreach, ZoomInfo, or similar tools.\nA commercially-minded approach with the ability to manage performance through data and inspection.\nPartnership experience in executive reporting and workflow documentation.\n\nAvalara is an AI-first Company\n\nAI is embedded in our workflows, decision-making, and products. Success here requires embracing AI as an essential capability.\nYou’ll bring experience using AI and AI-related technologies, ready to thrive here.\nYou’ll apply AI every day to business challenges - improving efficiency, contributing solutions, and driving results for your team, our company, and our customers.\nYou’ll grow with AI by staying curious about new trends and best practices, and by sharing what you learn so others can benefit too.\n\nHow We'll Take Care of You\n\nTotal Rewards \nIn addition to a great compensation package, paid time off, and paid parental leave, many Avalara employees are eligible for bonuses. \nHealth & Wellness \nBenefits vary by location but generally include private medical, life, and disability insurance. \nInclusive culture and diversity \nAvalara strongly supports diversity, equity, and inclusion, and is committed to integrating them into our business practices and our organizational culture. We also have a total of 8 employee-run resource groups, each with senior leadership and exec sponsorship. \n\nWhat You Need To Know About Avalara\n\nWe’re defining the relationship between tax and tech.\nWe’ve already built an industry-leading cloud compliance platform, processing over 54 billion customer API calls and over 6.6 million tax returns a year. Our growth is real - we're a billion dollar business - and we’re not slowing down until we’ve achieved our mission - to be part of every transaction in the world.\nWe’re bright, innovative, and disruptive, like the orange we love to wear. It captures our quirky spirit and optimistic mindset. It shows off the culture we’ve designed, that empowers our people to win. We’ve been different from day one. Join us, and your career will be too.\nWe’re An Equal Opportunity Employer\nSupporting diversity and inclusion is a cornerstone of our company — we don’t want people to fit into our culture, but to enrich it. All qualified candidates will receive consideration for employment without regard to race, color, creed, religion, age, gender, national orientation, disability, sexual orientation, US Veteran status, or any other factor protected by law. If you require any reasonable adjustments during the recruitment process, please let us know."
+      }
+    }
+  ]
+}
