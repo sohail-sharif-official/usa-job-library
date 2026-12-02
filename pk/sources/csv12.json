@@ -1,0 +1,2390 @@
+{
+  "source_name": "PK research · 12 November",
+  "original_file": "remote_jobs_pakistan_2026-11-12.csv",
+  "original_sha256": "a16d3b6030c288b0b03f383057c2d0a19c628fe75764fb31c9b7f98d463b5349",
+  "saved_date": "2026-11-12",
+  "original_rows": 238,
+  "note": "Job entries from this source included in the PK dashboard. These are saved research records; API provenance has not been established for every PK entry.",
+  "records": [
+    {
+      "original_row": 1,
+      "job_id": "PK-282",
+      "company": "Taraki Remote Roles",
+      "title": "ServiceNow Developer - SPM/PPM (Certified, Remote)",
+      "job_url": "https://jobs.taraki.co/jobs/servicenow-developer-spm-ppm-certified-remote-1794470146958x886570296640798700",
+      "saved_date": "2026-11-12",
+      "source_notes": "Employer not named; Taraki is a recruiting software vendor. ServiceNow certification required. Link built from the listing page path, not opened.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 2,
+      "job_id": "PK-029",
+      "company": "Amesium Analytics (Glasgow, UK)",
+      "title": "Data Engineer – Microsoft Fabric & Azure (Remote, Pakistan · UK hours)",
+      "job_url": "https://pk.linkedin.com/jobs/view/data-engineer-%E2%80%93-microsoft-fabric-azure-remote-pakistan-%C2%B7-uk-hours-at-amesium-analytics-4489965499",
+      "saved_date": "2026-11-12",
+      "source_notes": "LinkedIn Easy Apply only; couldn't confirm on a company page; asks for fewer years than you have.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 3,
+      "job_id": "PK-232",
+      "company": "ProArch",
+      "title": "Data Platform Architect",
+      "job_url": "https://weworkremotely.com/remote-jobs/proarch-data-platform-architect",
+      "saved_date": "2026-11-12",
+      "source_notes": "Confirm Asia includes Pakistan (may mean India only); contract; listing body couldn't be opened.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 4,
+      "job_id": "PK-265",
+      "company": "Smart Working (marketplace)",
+      "title": "Senior Python Engineer - Data (Remote, Full-Time) [AS340] (PK)",
+      "job_url": "https://jobs.lever.co/smart-working-solutions/5e289337-f73b-45c5-89be-d4ad12817e6c",
+      "saved_date": "2026-11-12",
+      "source_notes": "About 2 days old. No sentence on where the hire must live; location comes from Lever fields. Strongest lead found.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 5,
+      "job_id": "PK-298",
+      "company": "Vectorphile",
+      "title": "Senior Full Stack Engineer",
+      "job_url": "https://pk.linkedin.com/jobs/view/senior-full-stack-engineer-at-vectorphile-4488229625",
+      "saved_date": "2026-11-12",
+      "source_notes": "About 25 hours old. LinkedIn Easy Apply; company site has no careers page.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 6,
+      "job_id": "PK-173",
+      "company": "Lemon.io (marketplace)",
+      "title": "Senior Magento Developer",
+      "job_url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer",
+      "saved_date": "2026-11-12",
+      "source_notes": "Passed 24 hours during the run. Contract. PHP isn't one of your stacks. Listing body couldn't be opened.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 7,
+      "job_id": "PK-309",
+      "company": "Volga Partners",
+      "title": "Forensic Auditing Subject Matter Expert | AI Evaluation Specialist (On-Call)",
+      "job_url": "https://pk.linkedin.com/jobs/view/forensic-auditing-subject-matter-expert-ai-evaluation-specialist-on-call-at-volga-partners-4488291561",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 8,
+      "job_id": "PK-307",
+      "company": "Volga Partners",
+      "title": "Commercial Disputes Subject Matter Expert | AI Evaluation Specialist (On-Call)",
+      "job_url": "https://pk.linkedin.com/jobs/view/commercial-disputes-subject-matter-expert-ai-evaluation-specialist-on-call-at-volga-partners-4488283873",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 9,
+      "job_id": "PK-304",
+      "company": "Volga Partners",
+      "title": "(On-Call) Senior Investment Research & Capital Markets (SME) PKT/IND",
+      "job_url": "https://pk.linkedin.com/jobs/view/on-call-senior-investment-research-capital-markets-sme-pkt-ind-at-volga-partners-4488505012",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 10,
+      "job_id": "PK-310",
+      "company": "Volga Partners",
+      "title": "Insurance Risk Subject Matter Expert | AI Evaluation Specialist (On-Call) Remote",
+      "job_url": "https://pk.linkedin.com/jobs/view/insurance-risk-subject-matter-expert-ai-evaluation-specialist-on-call-remote-at-volga-partners-4488501236",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 11,
+      "job_id": "PK-306",
+      "company": "Volga Partners",
+      "title": "Claims Auditing Subject Matter Expert | AI Evaluation Specialist(On-Call) Remote",
+      "job_url": "https://pk.linkedin.com/jobs/view/claims-auditing-subject-matter-expert-ai-evaluation-specialist-on-call-remote-at-volga-partners-4488295279",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 12,
+      "job_id": "PK-305",
+      "company": "Volga Partners",
+      "title": "(On-Call) Senior Quantitative Finance SME (AI Evaluation) | Pakistan/India",
+      "job_url": "https://pk.linkedin.com/jobs/view/on-call-senior-quantitative-finance-sme-ai-evaluation-pakistan-india-at-volga-partners-4488288705",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 13,
+      "job_id": "PK-308",
+      "company": "Volga Partners",
+      "title": "Contract Compliance Subject Matter Expert | AI Evaluation Specialist (On-Call)",
+      "job_url": "https://pk.linkedin.com/jobs/view/contract-compliance-subject-matter-expert-ai-evaluation-specialist-on-call-at-volga-partners-4488291469",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 14,
+      "job_id": "PK-303",
+      "company": "Volga Partners",
+      "title": "(On-Call) Senior Investment Banking Subject Matter Expert (AI Evaluation)PKT/IND",
+      "job_url": "https://pk.linkedin.com/jobs/view/on-call-senior-investment-banking-subject-matter-expert-ai-evaluation-pkt-ind-at-volga-partners-4488290691",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-evaluation gig; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 15,
+      "job_id": "PK-240",
+      "company": "Remotefolio",
+      "title": "Sr. Full-Stack Software Engineer | $50-$100/hr Remote",
+      "job_url": "https://pk.linkedin.com/jobs/view/sr-full-stack-software-engineer-%2450-%24100-hr-remote-at-remotefolio-4488273567",
+      "saved_date": "2026-11-12",
+      "source_notes": "Same wording as known AI-training coding gigs.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 16,
+      "job_id": "PK-191",
+      "company": "micro1",
+      "title": "ML Engineer (MSc. or PhD)",
+      "job_url": "https://himalayas.app/companies/micro1/jobs/ml-engineer-msc-or-phd",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-training contract.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 17,
+      "job_id": "PK-187",
+      "company": "micro1",
+      "title": "Life Sciences Research Expert (Python)",
+      "job_url": "",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI-training contract. Link not captured.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 18,
+      "job_id": "PK-313",
+      "company": "Welocalize",
+      "title": "Audio Transcription Adjudicator",
+      "job_url": "https://weworkremotely.com/remote-jobs/welocalize-audio-transcription-adjudicator",
+      "saved_date": "2026-11-12",
+      "source_notes": "Transcription gig.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 19,
+      "job_id": "PK-238",
+      "company": "Recruit AI",
+      "title": "Senior Node.js Backend Developer - TJ / 1953969",
+      "job_url": "https://pk.linkedin.com/jobs/view/senior-node-js-backend-developer-tj-1953969-at-recruit-ai-4490325173",
+      "saved_date": "2026-11-12",
+      "source_notes": "Agency: its site describes an AI staffing/recruitment platform; client not named.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 20,
+      "job_id": "PK-107",
+      "company": "DopeTech",
+      "title": "Senior Backend Engineer (TypeScript, NestJS, AI-assisted)",
+      "job_url": "https://pk.linkedin.com/jobs/view/senior-backend-engineer-typescript-nestjs-ai-assisted-at-dopetech-4489997374",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: company careers page says \"We're not actively hiring at the moment.\"",
+      "saved_description": "Remote, Pakistan · Full-time contract · Paid monthly in USD\n\nAbout the role\nWe're hiring a senior backend engineer who ships production code with AI tools every day and has the architecture judgment to keep that code sound. You'll be the second senior engineer on our backend, working alongside our lead engineer to move our older backend services into one modular NestJS platform.\n\nDopeTech builds the mobile apps, websites and online ordering for licensed US cannabis retailers. Our platform is TypeScript end to end, and it connects every storefront to the retailer's point-of-sale and loyalty systems in real time. Stores take orders through it every day, so the migration has to happen with no downtime.\n\nHours: You work US Pacific business hours (about 11pm to 8am Pakistan time) and join the team's weekend on-call rotation.\n\nWhat you'll do\nPlan and lead the migration of existing backend modules into our object-oriented, plugin-based NestJS architecture, one module at a time.\nDesign each module: boundaries, data model, API surface and security, written up before the code.\nShip fast with AI coding agents, and own every line they write: review it, test it, and fix what they get wrong.\nKeep live systems running while traffic moves: data compatibility, parity checks, and a cutover and rollback plan per module.\nBuild and harden integrations with third-party retail systems: sync, orders, pricing and loyalty.\nEnforce multi-tenant isolation and authentication at the framework layer, not by hand in each feature.\nReview pull requests in depth for correctness and security, and mentor the engineers working with you.\nBack up our lead engineer on incidents, releases and architecture decisions.\n\nWhat we're looking for\nYou can design a backend module from a blank page, defend every boundary in it, and ship it quickly with AI. Must-haves:\nShipping with AI: you use AI coding agents (Claude Code, Cursor or similar) as your main way of working. You write clear specs for them, review their output critically, and know where they go wrong.\nTypeScript: strict typing, generics, and async Node.js you understand all the way down.\nObject-oriented design: a deep, practical command of OOP and design patterns (strategy, adapter, factory, template method, dependency inversion), and SOLID in real code. Our codebase is object-oriented, not functional.\nPlugin architecture: you have designed systems where features and integrations plug in behind a shared interface, so a new one is added without touching the core.\nNestJS in production: modules and dependency injection, guards, interceptors, pipes and custom decorators.\nMongoDB with Mongoose: schema and index design, aggregation pipelines, reading query plans, and safe data migrations.\nGraphQL API design: code-first schemas, resolvers, batching with DataLoader, and changing a schema without breaking clients.\nMulti-tenant architecture: where tenancy is enforced, and how to keep one customer's data out of another's reach.\nAuthentication: JWTs, sessions, refresh-token rotation and revocation, and API keys.\nLarge migrations: you have moved a live system to a new architecture step by step, without downtime.\nIntegrations: idempotency, retries, rate limits, webhooks, and syncing with an external system of record.\nTesting: Jest, and integration tests against a real database, not only mocks.\nWritten English: you write specs, reviews and incident notes a US team can act on.\nWe expect around 6 years of backend experience, including 2 or more building NestJS services in production. What you can show us matters more than years.\n\nNice to have\nRetail or e-commerce integrations: point-of-sale, loyalty, payments.\nCart, pricing and discount logic: promotions, rewards, tax, and quote-then-order flows.\nDocker, Kubernetes, AWS and CI/CD pipelines.\nExperience in the cannabis industry.\nA small-team background where you shipped features end to end and supported them in production.\n\nHow we work\nAI-native: the whole team builds, reviews and releases with AI coding agents.\nSmall and senior: you work directly with the lead engineer and ship features end to end.\nClear tickets: every change starts from a ticket with a user story and acceptance criteria.\nStaged releases: changes move through staging and UAT before a production release.\nReal reviews: every pull request is reviewed in depth for correctness and security before it merges.\n\nCompensation\nCompetitive, paid monthly in USD. Share your expected monthly rate in the application.\n\nHiring process\nIntro call (30 min): the role, the work ahead, and your background.\nArchitecture interview (60 min): walk us through a system you designed, then design a NestJS module for a real-world feature with us, choosing the OOP patterns and plugin boundaries.\nAI build exercise (paid, flat $100): build a small feature in a TypeScript, NestJS and Mongoose starter using the AI tools you normally use, then walk us through what you kept, changed and rejected.\nTeam call (45 min): meet the people you'd work with.\nOffer."
+    },
+    {
+      "original_row": 21,
+      "job_id": "PK-297",
+      "company": "VECTOR VIRAL (SMC-PRIVATE) LIMITED",
+      "title": "Backend Developer for Unity Games",
+      "job_url": "https://pk.linkedin.com/jobs/view/backend-developer-for-unity-games-at-vector-viral-smc-private-limited-4488249448",
+      "saved_date": "2026-11-12",
+      "source_notes": "Junior / entry level.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 22,
+      "job_id": "PK-294",
+      "company": "Unicare Medical Center Lahore",
+      "title": "Clinical Nutritionist",
+      "job_url": "https://pk.linkedin.com/jobs/view/clinical-nutritionist-at-unicare-medical-center-lahore-4488509249",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 23,
+      "job_id": "PK-094",
+      "company": "Codeable",
+      "title": "Cold Caller",
+      "job_url": "https://pk.linkedin.com/jobs/view/cold-caller-at-codeable-4488298155",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 24,
+      "job_id": "PK-262",
+      "company": "Smart Prop Firm",
+      "title": "Senior Brand & UI/UX Designer / Creative Lead",
+      "job_url": "https://pk.linkedin.com/jobs/view/senior-brand-ui-ux-designer-creative-lead-at-smart-prop-firm-4488293261",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (design).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 25,
+      "job_id": "PK-252",
+      "company": "SanityAI",
+      "title": "Business Development Partner (Commission Only, Remote)",
+      "job_url": "https://pk.linkedin.com/jobs/view/business-development-partner-commission-only-remote-at-sanityai-4489082379",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 26,
+      "job_id": "PK-105",
+      "company": "Digital Shaping",
+      "title": "Creative Strategist (Social & Video)",
+      "job_url": "https://pk.linkedin.com/jobs/view/creative-strategist-social-video-at-digital-shaping-4488278154",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 27,
+      "job_id": "PK-038",
+      "company": "ArizouLe",
+      "title": "Cold Caller",
+      "job_url": "https://pk.linkedin.com/jobs/view/cold-caller-at-arizoule-4488255419",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 28,
+      "job_id": "PK-260",
+      "company": "Setsail Marketing",
+      "title": "GTM Engineer / Outbound Cold Email Specialist (Remote)",
+      "job_url": "https://pk.linkedin.com/jobs/view/gtm-engineer-outbound-cold-email-specialist-remote-at-setsail-marketing-4489060465",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (sales outreach).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 29,
+      "job_id": "PK-311",
+      "company": "VoxGen",
+      "title": "WE'RE HIRING – REMOTE COLD CALLERS & SALES AGENTS",
+      "job_url": "https://pk.linkedin.com/jobs/view/we-re-hiring-%E2%80%93-remote-cold-callers-sales-agents-at-voxgen-4488258766",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 30,
+      "job_id": "PK-296",
+      "company": "VASL",
+      "title": "Healthcare Operations Coordinator",
+      "job_url": "https://pk.linkedin.com/jobs/view/healthcare-operations-coordinator-at-vasl-4488243487",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 31,
+      "job_id": "PK-011",
+      "company": "3PL Dynamics",
+      "title": "Sales Partner (Commission-Based)",
+      "job_url": "https://pk.linkedin.com/jobs/view/sales-partner-commission-based-at-3pl-dynamics-4488224942",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 32,
+      "job_id": "PK-295",
+      "company": "VASL",
+      "title": "Business Operations Executive (Creatives)",
+      "job_url": "https://pk.linkedin.com/jobs/view/business-operations-executive-creatives-at-vasl-4488219821",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 33,
+      "job_id": "PK-104",
+      "company": "Dexterz Technology",
+      "title": "Full Stack Web Developer",
+      "job_url": "https://in.linkedin.com/jobs/view/full-stack-web-developer-at-dexterz-technology-4489261173",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (India); internship.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 34,
+      "job_id": "PK-020",
+      "company": "Akkodis",
+      "title": "DevOps Engineer",
+      "job_url": "https://es.linkedin.com/jobs/view/devops-engineer-at-akkodis-4489252569",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Spain).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 35,
+      "job_id": "PK-146",
+      "company": "ITCO Solutions, Inc.",
+      "title": "Cloud Engineer",
+      "job_url": "https://in.linkedin.com/jobs/view/cloud-engineer-at-itco-solutions-inc-4490363032",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (India).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 36,
+      "job_id": "PK-021",
+      "company": "Akkodis",
+      "title": "MODELADOR/A BIM CON INGLÉS - 100% REMOTO",
+      "job_url": "https://es.linkedin.com/jobs/view/modelador-a-bim-con-ingl%C3%A9s-100%25-remoto-at-akkodis-4489247776",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (BIM modelling).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 37,
+      "job_id": "PK-102",
+      "company": "Deciphex",
+      "title": "Senior DevOps Engineer (Remote in UK ONLY)",
+      "job_url": "https://uk.linkedin.com/jobs/view/senior-devops-engineer-remote-in-uk-only-at-deciphex-4490363024",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UK only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 38,
+      "job_id": "PK-244",
+      "company": "Rolling Arrays",
+      "title": "Associate Consultant (SG HRTA)",
+      "job_url": "https://sg.linkedin.com/jobs/view/associate-consultant-sg-hrta-at-rolling-arrays-4490350511",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 39,
+      "job_id": "PK-234",
+      "company": "Qindel Group",
+      "title": "Desarrollador/a Senior Java. Full remote.",
+      "job_url": "https://es.linkedin.com/jobs/view/desarrollador-a-senior-java-full-remote-at-qindel-group-4488522663",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Spain).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 40,
+      "job_id": "PK-031",
+      "company": "Amtex Systems Inc",
+      "title": "Oracle Integration Developer / Oracle Integration Cloud ( OIC ) developer",
+      "job_url": "https://www.linkedin.com/jobs/view/oracle-integration-developer-oracle-integration-cloud-oic-developer-at-amtex-systems-inc-4490342853",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 41,
+      "job_id": "PK-039",
+      "company": "ATACANA GROUP Inc.",
+      "title": "Competitive Intelligence Consultant – Oncology (Remote)",
+      "job_url": "https://in.linkedin.com/jobs/view/competitive-intelligence-consultant-%E2%80%93-oncology-remote-at-atacana-group-inc-4489259129",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 42,
+      "job_id": "PK-110",
+      "company": "Eagleview",
+      "title": "Channel GTM Manager",
+      "job_url": "https://www.linkedin.com/jobs/view/channel-gtm-manager-at-eagleview-4490357159",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 43,
+      "job_id": "PK-120",
+      "company": "FinacPlus",
+      "title": "Associate - Utility Coordinator",
+      "job_url": "https://in.linkedin.com/jobs/view/associate-utility-coordinator-at-finacplus-4489253497",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 44,
+      "job_id": "PK-166",
+      "company": "Kodeva LLC",
+      "title": "Senior Network Cloud Engineer (Need 10+ years of expereince)",
+      "job_url": "https://www.linkedin.com/jobs/view/senior-network-cloud-engineer-need-10%2B-years-of-expereince-at-kodeva-llc-4488526527",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 45,
+      "job_id": "PK-045",
+      "company": "BairesDev",
+      "title": "Data Engineer - Remote Work",
+      "job_url": "https://cl.linkedin.com/jobs/view/data-engineer-remote-work-at-bairesdev-4489265042",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Chile).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 46,
+      "job_id": "PK-271",
+      "company": "Spoken Artists",
+      "title": "Business Development & Client Relations Manager",
+      "job_url": "https://ca.linkedin.com/jobs/view/business-development-client-relations-manager-at-spoken-artists-4489253495",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 47,
+      "job_id": "PK-208",
+      "company": "Nexwave",
+      "title": "Senior Data Engineer ( Python , Pyspark )(Full Time)",
+      "job_url": "https://www.linkedin.com/jobs/view/senior-data-engineer-python-pyspark-full-time-at-nexwave-4490342848",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 48,
+      "job_id": "PK-050",
+      "company": "BairesDev",
+      "title": "Staff Software Engineer (Node.js, AWS) - Remote Work",
+      "job_url": "https://cl.linkedin.com/jobs/view/staff-software-engineer-node-js-aws-remote-work-at-bairesdev-4489244778",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Chile).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 49,
+      "job_id": "PK-243",
+      "company": "RiseBeyond.Today",
+      "title": "Digital Marketing & Engagement Consultant (Fully Remote & Flexible)",
+      "job_url": "https://uk.linkedin.com/jobs/view/digital-marketing-engagement-consultant-fully-remote-flexible-at-risebeyond-today-4490336995",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 50,
+      "job_id": "PK-209",
+      "company": "NinjaOne",
+      "title": "Tier 1 Security Operations Center (SOC) Analyst",
+      "job_url": "https://uk.linkedin.com/jobs/view/tier-1-security-operations-center-soc-analyst-at-ninjaone-4490363009",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (SOC analyst); also wrong country.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 51,
+      "job_id": "PK-030",
+      "company": "Amtex Systems Inc",
+      "title": "Oracle Integration Cloud (OIC) Consultant",
+      "job_url": "https://www.linkedin.com/jobs/view/oracle-integration-cloud-oic-consultant-at-amtex-systems-inc-4490352429",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 52,
+      "job_id": "PK-170",
+      "company": "Latham, The Pool Company",
+      "title": "Cross-Functional Project Manager",
+      "job_url": "https://www.linkedin.com/jobs/view/cross-functional-project-manager-at-latham-the-pool-company-4488516852",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 53,
+      "job_id": "PK-169",
+      "company": "Latham, The Pool Company",
+      "title": "Category Manager",
+      "job_url": "https://www.linkedin.com/jobs/view/category-manager-at-latham-the-pool-company-4488534177",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 54,
+      "job_id": "PK-131",
+      "company": "Gulf Engineering & Contracting Services (Pvt.) Ltd.",
+      "title": "Cybersecurity Analyt",
+      "job_url": "https://www.linkedin.com/jobs/view/cybersecurity-analyt-at-gulf-engineering-contracting-services-pvt-ltd-4490352301",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US); entry level.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 55,
+      "job_id": "PK-070",
+      "company": "Cactus Communications",
+      "title": "Contractual Copyeditor: Humanities",
+      "job_url": "https://id.linkedin.com/jobs/view/contractual-copyeditor-humanities-at-cactus-communications-4488517466",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 56,
+      "job_id": "PK-067",
+      "company": "Cactus Communications",
+      "title": "Contractual Copyeditor – Physical Sciences / Engineering",
+      "job_url": "https://id.linkedin.com/jobs/view/contractual-copyeditor-%E2%80%93-physical-sciences-engineering-at-cactus-communications-4488517558",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 57,
+      "job_id": "PK-114",
+      "company": "Enhanced Labs",
+      "title": "Email Marketing Specialist (e-commerce health and wellness brand)",
+      "job_url": "https://tr.linkedin.com/jobs/view/email-marketing-specialist-e-commerce-health-and-wellness-brand-at-enhanced-labs-4488520676",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 58,
+      "job_id": "PK-119",
+      "company": "FAIR Football AI",
+      "title": "Football Content Creator",
+      "job_url": "https://uk.linkedin.com/jobs/view/football-content-creator-at-fair-football-ai-4490342528",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 59,
+      "job_id": "PK-245",
+      "company": "Runflow",
+      "title": "DevOps Engineer.",
+      "job_url": "https://www.linkedin.com/jobs/view/devops-engineer-at-runflow-4489247820",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 60,
+      "job_id": "PK-014",
+      "company": "A Foundery",
+      "title": "Co-Founder LedgerOps Ai",
+      "job_url": "https://www.linkedin.com/jobs/view/co-founder-ledgerops-ai-at-a-foundery-4488525599",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not an engineering job (co-founder).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 61,
+      "job_id": "PK-137",
+      "company": "HYR Global Source Inc",
+      "title": "Oracle Fusion Cloud Expenses Consultant 100% Remote",
+      "job_url": "https://www.linkedin.com/jobs/view/oracle-fusion-cloud-expenses-consultant%C2%A0100%25-remote-at-hyr-global-source-inc-4490343706",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (functional consultant); US.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 62,
+      "job_id": "PK-074",
+      "company": "Care Quality Commission",
+      "title": "Community Health Services Inspector - South Network",
+      "job_url": "https://uk.linkedin.com/jobs/view/community-health-services-inspector-south-network-at-care-quality-commission-4489255269",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 63,
+      "job_id": "PK-013",
+      "company": "A Foundery",
+      "title": "Co-Founder EveronnAi",
+      "job_url": "https://www.linkedin.com/jobs/view/co-founder-everonnai-at-a-foundery-4488518733",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not an engineering job (co-founder).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 64,
+      "job_id": "PK-172",
+      "company": "LegacyX UK",
+      "title": "Chief Technology Officer & Investment Partner (CTO)",
+      "job_url": "https://uk.linkedin.com/jobs/view/chief-technology-officer-investment-partner-cto-at-legacyx-uk-4490353159",
+      "saved_date": "2026-11-12",
+      "source_notes": "Executive role; UK.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 65,
+      "job_id": "PK-123",
+      "company": "FortifyData",
+      "title": "Technical Customer Success Manager",
+      "job_url": "https://www.linkedin.com/jobs/view/technical-customer-success-manager-at-fortifydata-4490349380",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 66,
+      "job_id": "PK-168",
+      "company": "L&G Consultancy",
+      "title": "CJA / Web SDK Engineer || Adobe Certified",
+      "job_url": "https://in.linkedin.com/jobs/view/cja-web-sdk-engineer-adobe-certified-at-l-g-consultancy-4489251616",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (India).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 67,
+      "job_id": "PK-121",
+      "company": "Financial Analytics Club- IIM-Jammu",
+      "title": "Recruitment Coordinatr",
+      "job_url": "https://ca.linkedin.com/jobs/view/recruitment-coordinatr-at-financial-analytics-club-iim-jammu-4489258164",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 68,
+      "job_id": "PK-315",
+      "company": "WeTechForU",
+      "title": "Social Media & Digital Content Specialist",
+      "job_url": "https://in.linkedin.com/jobs/view/social-media-digital-content-specialist-at-wetechforu-4488515838",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 69,
+      "job_id": "PK-118",
+      "company": "Faculté de l’apprentissage continu (FAC) | Université de Montréal",
+      "title": "Chargé.e de cours en santé publique/santé adultes et personnes âgées",
+      "job_url": "https://ca.linkedin.com/jobs/view/charg%C3%A9-e-de-cours-en-sant%C3%A9-publique-sant%C3%A9-adultes-et-personnes-%C3%A2g%C3%A9es-maladies-chroniques-vieillissement-etc-at-facult%C3%A9-de-l%E2%80%99apprentissage-continu-fac-universit%C3%A9-de-montr%C3%A9al-4489250746",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 70,
+      "job_id": "PK-211",
+      "company": "Numera",
+      "title": "Financial Controller",
+      "job_url": "https://www.linkedin.com/jobs/view/financial-controller-at-numera-4489244925",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 71,
+      "job_id": "PK-138",
+      "company": "HYR Global Source Inc",
+      "title": "Remote Job - Senior Oracle Fusion HCM OTL Technical Consultant - W2 Only",
+      "job_url": "https://www.linkedin.com/jobs/view/remote-job-senior-oracle-fusion-hcm-otl-technical-consultant-w2-only-at-hyr-global-source-inc-4490344646",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US, W2 only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 72,
+      "job_id": "PK-139",
+      "company": "HYR Global Source Inc",
+      "title": "Remote Job - Senior Oracle HCM Cloud Absence Management Functional Consultant - W2 Only",
+      "job_url": "https://www.linkedin.com/jobs/view/remote-job-senior-oracle-hcm-cloud-absence-management-functional-consultant-w2-only-at-hyr-global-source-inc-4490341705",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (functional consultant); US.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 73,
+      "job_id": "PK-109",
+      "company": "E3 Group",
+      "title": "Customer Success Manager",
+      "job_url": "https://www.linkedin.com/jobs/view/customer-success-manager-at-e3-group-4489241990",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 74,
+      "job_id": "PK-258",
+      "company": "Sentara Health",
+      "title": "Enterprise Analytics Consultant",
+      "job_url": "https://www.linkedin.com/jobs/view/enterprise-analytics-consultant-at-sentara-health-4489242983",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering; US states only.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 75,
+      "job_id": "PK-200",
+      "company": "Nametag",
+      "title": "Full Stack Engineer, Integrations",
+      "job_url": "https://www.linkedin.com/jobs/view/full-stack-engineer-integrations-at-nametag-4490356080",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 76,
+      "job_id": "PK-195",
+      "company": "MindMerge Tech",
+      "title": "SoftLab Consultant",
+      "job_url": "https://www.linkedin.com/jobs/view/softlab-consultant-at-mindmerge-tech-4489259149",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 77,
+      "job_id": "PK-041",
+      "company": "Auren Capital",
+      "title": "Financial Content Specialist",
+      "job_url": "https://sa.linkedin.com/jobs/view/financial-content-specialist-at-auren-capital-4488502526",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 78,
+      "job_id": "PK-106",
+      "company": "Dilulu Foundation",
+      "title": "Volunteer AI Video Creator",
+      "job_url": "https://www.linkedin.com/jobs/view/volunteer-ai-video-creator-at-dilulu-foundation-4490338985",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (volunteer).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 79,
+      "job_id": "PK-052",
+      "company": "BeaconFire Inc.",
+      "title": "Data Engineer",
+      "job_url": "https://www.linkedin.com/jobs/view/data-engineer-at-beaconfire-inc-4489249752",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US); entry level.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 80,
+      "job_id": "PK-028",
+      "company": "Amber Labs",
+      "title": "Principal DevOps Engineer",
+      "job_url": "https://uk.linkedin.com/jobs/view/principal-devops-engineer-at-amber-labs-4490346467",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UK).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 81,
+      "job_id": "PK-111",
+      "company": "EBIS Business Techschool",
+      "title": "Maquetador/a de Vídeo | Colombia | 100% Remoto",
+      "job_url": "https://co.linkedin.com/jobs/view/maquetador-a-de-v%C3%ADdeo-colombia-100%25-remoto-at-ebis-business-techschool-4489954341",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 82,
+      "job_id": "PK-049",
+      "company": "BairesDev",
+      "title": "Software Engineer (FastAPI) - Remote Work",
+      "job_url": "https://co.linkedin.com/jobs/view/software-engineer-fastapi-remote-work-at-bairesdev-4489254143",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Colombia).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 83,
+      "job_id": "PK-231",
+      "company": "ProArch",
+      "title": "Business System Analyst",
+      "job_url": "https://weworkremotely.com/remote-jobs/proarch-business-system-analyst",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (analyst).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 84,
+      "job_id": "PK-087",
+      "company": "Changing Lives Productions LLC",
+      "title": "Assistant Editor",
+      "job_url": "https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 85,
+      "job_id": "PK-032",
+      "company": "APADCode",
+      "title": "Part-Time Data Entry Specialist",
+      "job_url": "https://weworkremotely.com/remote-jobs/apadcode-part-time-data-entry-specialist",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 86,
+      "job_id": "PK-198",
+      "company": "Motive",
+      "title": "Financial Product Specialist II",
+      "job_url": "https://job-boards.greenhouse.io/gomotive/jobs/8938072002",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering. Motive had no Pakistan engineering roles this week.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 87,
+      "job_id": "PK-266",
+      "company": "Smart Working (marketplace)",
+      "title": "Senior React Native Engineer (Remote, Full-Time) [HR222]",
+      "job_url": "",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (India). Link not captured.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 88,
+      "job_id": "PK-122",
+      "company": "Flipdish",
+      "title": "Unknown (posting 4554481101)",
+      "job_url": "https://job-boards.greenhouse.io/flipdish/jobs/4554481101",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: Greenhouse returns 404.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 89,
+      "job_id": "PK-100",
+      "company": "Crossover (marketplace, for Trilogy)",
+      "title": "DevOps Engineer",
+      "job_url": "https://www.crossover.com/jobs/ai-developer/t-a0sIj000000voagIAA/trilogy-devops-engineer",
+      "saved_date": "2026-11-12",
+      "source_notes": "Confirm Pakistan is eligible, the date and details.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 90,
+      "job_id": "PK-063",
+      "company": "Buoyant",
+      "title": "Senior Software Engineer, Kubernetes Control Plane",
+      "job_url": "",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location not confirmed on Buoyant's own page. Link not captured.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 91,
+      "job_id": "PK-016",
+      "company": "Addepto",
+      "title": "Data Engineer",
+      "job_url": "",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location not confirmed with the employer. Link not captured.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 92,
+      "job_id": "PK-154",
+      "company": "Joblet-AI",
+      "title": "Data Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/data-engineer-remote-at-joblet-ai-4489061774",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI hiring/gig platform; client not named; also posts AI-evaluator and part-time no-minimum-hours work.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 93,
+      "job_id": "PK-163",
+      "company": "Joblet-AI",
+      "title": "Senior Go Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/senior-go-engineer-remote-at-joblet-ai-4489074443",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI hiring/gig platform; client not named.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 94,
+      "job_id": "PK-161",
+      "company": "Joblet-AI",
+      "title": "Scientific Python Developer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/scientific-python-developer-remote-at-joblet-ai-4489069657",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI hiring/gig platform; client not named.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 95,
+      "job_id": "PK-148",
+      "company": "Joblet-AI",
+      "title": "AI Conversation Designer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/ai-conversation-designer-remote-at-joblet-ai-4489076270",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI hiring/gig platform; not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 96,
+      "job_id": "PK-159",
+      "company": "Joblet-AI",
+      "title": "Python Machine Learning Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/python-machine-learning-engineer-remote-at-joblet-ai-4489076303",
+      "saved_date": "2026-11-12",
+      "source_notes": "AI hiring/gig platform; client not named.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 97,
+      "job_id": "PK-174",
+      "company": "Lemon.io (marketplace)",
+      "title": "Senior React Full-stack Developer",
+      "job_url": "https://lemon.io/for-developers/",
+      "saved_date": "2026-11-12",
+      "source_notes": "Ad leads to Lemon.io's general join-our-network page, not a specific job. Independent contractor.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 98,
+      "job_id": "PK-242",
+      "company": "Rewaa",
+      "title": "Principal Software Engineer (Full Stack)",
+      "job_url": "https://rewaa.recruitee.com/o/principal-software-engineer",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: careers page no longer hosted on Recruitee.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 99,
+      "job_id": "PK-022",
+      "company": "AllShore Talent",
+      "title": "Senior Backend Engineer (FastAPI, LangChain, RAG) 100% Remote Pakistan Only",
+      "job_url": "https://allshoretalent.recruitee.com/o/senior-backend-engineer-fastapi-langchain-rag-systems-100-remote-pakistan-only",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: 404.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 100,
+      "job_id": "PK-225",
+      "company": "Pavago",
+      "title": "Senior Backend Engineer",
+      "job_url": "https://apply.workable.com/pavago/j/34E2B7263D/apply",
+      "saved_date": "2026-11-12",
+      "source_notes": "Too old (over 7 days); staffing agency, client not named.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 101,
+      "job_id": "PK-226",
+      "company": "Pavago",
+      "title": "Senior Software Engineer (5604814BD7)",
+      "job_url": "https://apply.workable.com/pavago/jobs/view/5604814BD7",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: 404.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 102,
+      "job_id": "PK-227",
+      "company": "Pavago",
+      "title": "Software Engineer (BC0548F497)",
+      "job_url": "https://apply.workable.com/pavago/jobs/view/BC0548F497",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: 404.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 103,
+      "job_id": "PK-024",
+      "company": "Altamira.ai",
+      "title": "Senior DevOps Engineer",
+      "job_url": "https://remotive.com/remote/jobs/devops/senior-devops-engineer-4539149",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not open: 410 Gone.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 104,
+      "job_id": "PK-130",
+      "company": "GT",
+      "title": "Senior Agentic AI Engineer (NDA)",
+      "job_url": "",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Poland). Link not captured.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 105,
+      "job_id": "PK-147",
+      "company": "Jobicy feed (13 jobs)",
+      "title": "Various developer roles",
+      "job_url": "https://jobicy.com",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country. Individual titles not captured (one row stands for 13 jobs).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 106,
+      "job_id": "PK-214",
+      "company": "OpenArt AI",
+      "title": "Discord Community Manager",
+      "job_url": "https://jobs.ashbyhq.com/openart/62469f77-fd51-4f63-96c1-773707a2112b",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 107,
+      "job_id": "PK-229",
+      "company": "Power Digital",
+      "title": "CPG Paid Advertising Strategist, Client Experience",
+      "job_url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5292869007",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 108,
+      "job_id": "PK-235",
+      "company": "Quicklizard",
+      "title": "Senior Pre-Sales & CSM US",
+      "job_url": "https://www.comeet.com/jobs/quicklizard/C9.004/senior-pre-sales--csm-us/A3.575",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 109,
+      "job_id": "PK-288",
+      "company": "Thrive Market",
+      "title": "Performance Creative Coordinator (Contractor)",
+      "job_url": "https://thrivemarketjobs.com/job_posting.html?id=4504316009&gh_jid=4504316009",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 110,
+      "job_id": "PK-056",
+      "company": "Blueprint Technologies",
+      "title": "Supply Chain Planner – Hardware",
+      "job_url": "https://job-boards.greenhouse.io/bpcs/jobs/8381839",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 111,
+      "job_id": "PK-302",
+      "company": "Virtusa",
+      "title": "Data Engineer",
+      "job_url": "https://itmagination.zohorecruit.eu/jobs/Careers/8050000035457668/Data-Engineer",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed (page didn't render).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 112,
+      "job_id": "PK-221",
+      "company": "Oyster Yachts",
+      "title": "OYSTER WORLD RALLY | First Mate & Deck/Cook/All Rounder Couple Team",
+      "job_url": "https://oysteryachts.zohorecruit.com/jobs/Careers/382720000009187044/OYSTER-WORLD-RALLY-First-Mate-Deck-Cook-All-Rounder-Couple-Team",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 113,
+      "job_id": "PK-042",
+      "company": "Avina",
+      "title": "Implementación de una Plataforma Digital de Colaboración para la Comunidad Avina",
+      "job_url": "https://avina.bamboohr.com/careers/235",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not an engineering job (consulting project).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 114,
+      "job_id": "PK-301",
+      "company": "Virtusa",
+      "title": "Classic AI/ML Data Scientist",
+      "job_url": "https://itmagination.zohorecruit.eu/jobs/Careers/8050000035457618/Classic-AI-ML-Data-Scientist",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed (page didn't render).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 115,
+      "job_id": "PK-284",
+      "company": "Team Up Services",
+      "title": "Sales Operations Coordinator",
+      "job_url": "https://team-up.zohorecruit.com/jobs/Careers/616278000023917167/Sales-Operations-Coordinator",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 116,
+      "job_id": "PK-182",
+      "company": "Massive Rocket",
+      "title": "Software Development Engineer in Test (SDET)",
+      "job_url": "https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Europe).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 117,
+      "job_id": "PK-089",
+      "company": "CLARITY",
+      "title": "SAP ABAP RAR Consultant",
+      "job_url": "https://claritycx.bamboohr.com/careers/479",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 118,
+      "job_id": "PK-088",
+      "company": "CLARITY",
+      "title": "SAP ABAP FICA Consultant",
+      "job_url": "https://claritycx.bamboohr.com/careers/478",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 119,
+      "job_id": "PK-112",
+      "company": "Elfonze Technologies Pvt Ltd",
+      "title": "Oracle Integration Cloud (OIC) Technical Consultant",
+      "job_url": "https://elfonze.zohorecruit.in/jobs/Careers/41527000037163698/Oracle-Integration-Cloud-OIC-Technical-Consultant",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 120,
+      "job_id": "PK-237",
+      "company": "Radiology Partners",
+      "title": "Software Engineer Team Lead - AI Healthcare Applications",
+      "job_url": "https://careers.radpartners.com/careersmarketplace/JobDetail/Remote-Software-Engineer-Team-Lead-AI-Healthcare-Applications/20899",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 121,
+      "job_id": "PK-256",
+      "company": "Seed",
+      "title": "Senior Frontend Engineer",
+      "job_url": "https://job-boards.greenhouse.io/seed/jobs/8001105003",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 122,
+      "job_id": "PK-055",
+      "company": "Blink Health",
+      "title": "Sr. Commercial Strategy & Operations Analyst",
+      "job_url": "https://job-boards.greenhouse.io/blinkhealth/jobs/8936996002",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 123,
+      "job_id": "PK-248",
+      "company": "RunTalent",
+      "title": "11141 - Consultor(a) SAP DRC - Sênior",
+      "job_url": "https://runtalent.zohorecruit.com/jobs/Careers/554230000129150308/11141-Consultor-a-SAP-DRC-S%C3%AAnior",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (SAP functional).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 124,
+      "job_id": "PK-247",
+      "company": "RunTalent",
+      "title": "11140 - Consultor (a) SAP SD - Sênior",
+      "job_url": "https://runtalent.zohorecruit.com/jobs/Careers/554230000129154041/11140-Consultor-a-SAP-SD-S%C3%AAnior",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (SAP functional).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 125,
+      "job_id": "PK-057",
+      "company": "Boomering Inc",
+      "title": "Executive Operations Coordinator",
+      "job_url": "https://boomering.zohorecruit.com/jobs/Careers/622640000073229027/Executive-Operations-Coordinator",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 126,
+      "job_id": "PK-206",
+      "company": "Netrist Solutions",
+      "title": "Senior Test Automation Engineer (Temporary Position)",
+      "job_url": "https://netrist.zohorecruit.com/jobs/Careers/363984000011632012/Senior-Test-Automation-Engineer-Temporary-Position",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 127,
+      "job_id": "PK-205",
+      "company": "Netrist Solutions",
+      "title": "Full Stack Developer (Temporary Position)",
+      "job_url": "https://netrist.zohorecruit.com/jobs/Careers/363984000011632026/Full-Stack-Developer-Temporary-Position",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 128,
+      "job_id": "PK-246",
+      "company": "RunTalent",
+      "title": "11138 - Consultor(a) SAP MM - Sênior",
+      "job_url": "https://runtalent.zohorecruit.com/jobs/Careers/554230000129158014/11138-Consultor-a-SAP-MM-S%C3%AAnior",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (SAP functional).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 129,
+      "job_id": "PK-179",
+      "company": "Luminary Labs",
+      "title": "Freelancers (open call)",
+      "job_url": "https://jobs.lever.co/luminary-labs/1d4304a0-267e-4bf6-b929-af50230fdf52",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not a specific engineering job.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 130,
+      "job_id": "PK-291",
+      "company": "Tremendous",
+      "title": "Enterprise Account Executive - Platform Clients",
+      "job_url": "https://jobs.ashbyhq.com/Tremendous/77ade678-c17e-445f-b3ca-7c4fa3bfaf79",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 131,
+      "job_id": "PK-314",
+      "company": "Westwise Group",
+      "title": "Legal Client Acquisition Specialist",
+      "job_url": "https://westwisegroup.zohorecruit.com/jobs/Careers/818711000002209278/Legal-Client-Acquisition-Specialist",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 132,
+      "job_id": "PK-261",
+      "company": "Shuru Technologies Private Limited",
+      "title": "Senior Java Engineer",
+      "job_url": "https://shurutech.zohorecruit.in/jobs/Careers/156977000028363285/Senior-Java-Engineer",
+      "saved_date": "2026-11-12",
+      "source_notes": "Location couldn't be confirmed (page didn't render).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 133,
+      "job_id": "PK-275",
+      "company": "Superlanet",
+      "title": "Coder II - Professional Fee (Cardiothoracic Surgery)",
+      "job_url": "https://superlanet.zohorecruit.com/jobs/Careers/394790000017984209/Coder-II-Professional-Fee-Cardiothoracic-Surgery",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (medical coding).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 134,
+      "job_id": "PK-065",
+      "company": "Business Financial Group",
+      "title": "Paid Campaign Specialist & Copywriter",
+      "job_url": "https://businessfinancialgroup.zohorecruit.com/jobs/Careers/44488000014906278/Paid-Campaign-Specialist-Copywriter",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 135,
+      "job_id": "PK-064",
+      "company": "Business Financial Group",
+      "title": "Cold Email Marketing Specialist",
+      "job_url": "https://businessfinancialgroup.zohorecruit.com/jobs/Careers/44488000014906189/Cold-Email-Marketing-Specialist",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 136,
+      "job_id": "PK-210",
+      "company": "No Sweat Work Media",
+      "title": "Freelance Creator Manager / Campaign Manager (Remote, South Africa)",
+      "job_url": "https://ns.zohorecruit.com/jobs/Careers/710748000018074945/Freelance-Creator-Manager-Campaign-Manager-R3-045-R4-350-per-Day-Before-Tax-Remote-South-Africa-ASAP-Until-Christmas-2026",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 137,
+      "job_id": "PK-143",
+      "company": "Inabia Software & Consulting Inc.",
+      "title": "MacOS Cyber Security Engineer, Endpoint Security (C++/Swift)",
+      "job_url": "https://inabia.applytojob.com/apply/b4BgfvBk9Y/MacOS-Cyber-Security-Engineer-Endpoint-Security-CSwift",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (US).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 138,
+      "job_id": "PK-128",
+      "company": "GOODRECRUITER",
+      "title": "Chef de projets fonciers ENR (H/F)",
+      "job_url": "https://goodrecruiter.zohorecruit.eu/jobs/Careers/58390000019758021/Chef-de-projets-fonciers-ENR-H-F",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 139,
+      "job_id": "PK-125",
+      "company": "Gebbs Healthcare Solutions Inc",
+      "title": "Inpatient Coder (Swing bed)",
+      "job_url": "https://ats.rippling.com/gebbs/jobs/170d130d-a75a-400a-b7dc-e3b879078b68",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (medical coding).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 140,
+      "job_id": "PK-220",
+      "company": "Outsource Access",
+      "title": "Xactimate Estimator & Claims Specialist (Remote)",
+      "job_url": "https://outsourceaccess.zohorecruit.com/jobs/Careers/812174000013687700/Xactimate-Estimator-Claims-Specialist-Remote",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering; too old.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 141,
+      "job_id": "PK-213",
+      "company": "Onflo",
+      "title": "Client Solutions Manager",
+      "job_url": "https://ats.rippling.com/onflo/jobs/a2637568-c368-4fcb-81d9-4b09abea2910",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering; too old.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 142,
+      "job_id": "PK-218",
+      "company": "Outsource Access",
+      "title": "HubSpot Coding Specialist (Remote)",
+      "job_url": "https://outsourceaccess.zohorecruit.com/jobs/Careers/812174000011277358/HubSpot-Coding-Specialist-Remote",
+      "saved_date": "2026-11-12",
+      "source_notes": "Too old (over 7 days).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 143,
+      "job_id": "PK-219",
+      "company": "Outsource Access",
+      "title": "Specialized B2B Sales Closer (Remote)",
+      "job_url": "https://outsourceaccess.zohorecruit.com/jobs/Careers/812174000010615286/Specialized-B2B-Sales-Closer-Remote",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering; too old.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 144,
+      "job_id": "PK-067",
+      "company": "Cactus Communications",
+      "title": "Contractual Copyeditor – Physical Sciences / Engineering",
+      "job_url": "https://id.linkedin.com/jobs/view/contractual-copyeditor-%E2%80%93-physical-sciences-engineering-at-cactus-communications-4488517558",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 145,
+      "job_id": "PK-114",
+      "company": "Enhanced Labs",
+      "title": "Email Marketing Specialist (e-commerce health and wellness brand)",
+      "job_url": "https://tr.linkedin.com/jobs/view/email-marketing-specialist-e-commerce-health-and-wellness-brand-at-enhanced-labs-4488520676",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 146,
+      "job_id": "PK-312",
+      "company": "WE AS WEB",
+      "title": "BACKEND DEVELOPER",
+      "job_url": "https://gr.linkedin.com/jobs/view/backend-developer-at-we-as-web-4488287966",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Greece).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 147,
+      "job_id": "PK-129",
+      "company": "Gravity Infosolutions, Inc.",
+      "title": "Performance Marketing Manager- Finance-Contract",
+      "job_url": "https://tw.linkedin.com/jobs/view/performance-marketing-manager-finance-contract-at-gravity-infosolutions-inc-4489246710",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 148,
+      "job_id": "PK-216",
+      "company": "OpusClip",
+      "title": "Senior Software Engineer, Platform, Taiwan",
+      "job_url": "https://tw.linkedin.com/jobs/view/senior-software-engineer-platform-taiwan-at-opusclip-4490322080",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Taiwan).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 149,
+      "job_id": "PK-165",
+      "company": "KK Group",
+      "title": "System Manager, Energy Management Systems (EMS) & Hybrid Power Plant Controller (HPPC)",
+      "job_url": "https://dk.linkedin.com/jobs/view/system-manager-energy-management-systems-ems-hybrid-power-plant-controller-hppc-at-kk-group-4490332630",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 150,
+      "job_id": "PK-068",
+      "company": "Cactus Communications",
+      "title": "Contractual Copyeditor – Physical Sciences / Engineering",
+      "job_url": "https://tr.linkedin.com/jobs/view/contractual-copyeditor-%E2%80%93-physical-sciences-engineering-at-cactus-communications-4488510886",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 151,
+      "job_id": "PK-034",
+      "company": "Appinio",
+      "title": "Senior Consumer Insights Manager - Americas (m/f/d)",
+      "job_url": "https://pa.linkedin.com/jobs/view/senior-consumer-insights-manager-americas-m-f-d-at-appinio-4490099659",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 152,
+      "job_id": "PK-036",
+      "company": "Appinio",
+      "title": "Senior Research Consultant - Americas (m/f/d)",
+      "job_url": "https://pa.linkedin.com/jobs/view/senior-research-consultant-americas-m-f-d-at-appinio-4490099661",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 153,
+      "job_id": "PK-103",
+      "company": "DEV CHAMPIONS I.T",
+      "title": "Senior Software Engineer",
+      "job_url": "https://ng.linkedin.com/jobs/view/senior-software-engineer-at-dev-champions-i-t-4490331933",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Nigeria).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 154,
+      "job_id": "PK-292",
+      "company": "Trigyn Technologies",
+      "title": "Cloud DevOps Engineer",
+      "job_url": "https://ro.linkedin.com/jobs/view/cloud-devops-engineer-at-trigyn-technologies-4487808069",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Europe).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 155,
+      "job_id": "PK-075",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://ro.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490307446",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 156,
+      "job_id": "PK-035",
+      "company": "Appinio",
+      "title": "Senior Consumer Insights Manager - Americas (m/f/d)",
+      "job_url": "https://cr.linkedin.com/jobs/view/senior-consumer-insights-manager-americas-m-f-d-at-appinio-4490314184",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 157,
+      "job_id": "PK-076",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://se.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490301724",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 158,
+      "job_id": "PK-026",
+      "company": "ALXICORN",
+      "title": "Senior - Software Developer",
+      "job_url": "https://bd.linkedin.com/jobs/view/senior-software-developer-at-alxicorn-4490326632",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Bangladesh).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 159,
+      "job_id": "PK-069",
+      "company": "Cactus Communications",
+      "title": "Contractual Copyeditor – Physical Sciences / Engineering",
+      "job_url": "https://eg.linkedin.com/jobs/view/contractual-copyeditor-%E2%80%93-physical-sciences-engineering-at-cactus-communications-4488526280",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 160,
+      "job_id": "PK-027",
+      "company": "Amach",
+      "title": "Senior DevOps Engineer",
+      "job_url": "https://ro.linkedin.com/jobs/view/senior-devops-engineer-at-amach-4489084943",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Romania).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 161,
+      "job_id": "PK-108",
+      "company": "DXC Technology",
+      "title": "Regular CAMS Business Analyst | Remote Romania",
+      "job_url": "https://ro.linkedin.com/jobs/view/regular-cams-business-analyst-remote-romania-at-dxc-technology-4490313681",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 162,
+      "job_id": "PK-241",
+      "company": "Remotefolio",
+      "title": "Sr. Full-Stack Software Engineer | $50-$100/hr Remote",
+      "job_url": "https://ng.linkedin.com/jobs/view/sr-full-stack-software-engineer-%2450-%24100-hr-remote-at-remotefolio-4488518304",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Nigeria listing); gig template.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 163,
+      "job_id": "PK-236",
+      "company": "Qutton Group",
+      "title": "Senior Financial Controller (Part-Time)",
+      "job_url": "https://eg.linkedin.com/jobs/view/senior-financial-controller-part-time-at-qutton-group-4488511669",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 164,
+      "job_id": "PK-217",
+      "company": "Ostitech",
+      "title": "Senior Full-Stack Developer (Remote, NZ)",
+      "job_url": "https://nz.linkedin.com/jobs/view/senior-full-stack-developer-remote-nz-at-ostitech-4490303750",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (New Zealand).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 165,
+      "job_id": "PK-207",
+      "company": "Nexa Consulting",
+      "title": "Freelance Talent Sourcers (Remote, commissions illimitées)",
+      "job_url": "https://rw.linkedin.com/jobs/view/freelance-talent-sourcers-remote-commissions-illimit%C3%A9es-at-nexa-consulting-4490331119",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 166,
+      "job_id": "PK-222",
+      "company": "Palo Alto Networks",
+      "title": "Solutions Consultant - FSI",
+      "job_url": "https://za.linkedin.com/jobs/view/solutions-consultant-fsi-at-palo-alto-networks-4488502828",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 167,
+      "job_id": "PK-324",
+      "company": "Zenphi",
+      "title": "Full Stack Engineer",
+      "job_url": "https://lk.linkedin.com/jobs/view/full-stack-engineer-at-zenphi-4489093800",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Sri Lanka).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 168,
+      "job_id": "PK-197",
+      "company": "Money Transfer Solutions",
+      "title": "Web3 Portfolio and Capital Manager",
+      "job_url": "https://sg.linkedin.com/jobs/view/web3-portfolio-and-capital-manager-at-money-transfer-solutions-4489095614",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 169,
+      "job_id": "PK-086",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | Product Foundations",
+      "job_url": "https://ua.linkedin.com/jobs/view/senior-software-engineer-product-foundations-at-cast-ai-4490319040",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 170,
+      "job_id": "PK-279",
+      "company": "SupportYourApp",
+      "title": "(fluent Ukrainian and English) Legal Counsel (Global)",
+      "job_url": "https://ua.linkedin.com/jobs/view/fluent-ukrainian-and-english-legal-counsel-global-at-supportyourapp-4490097691",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 171,
+      "job_id": "PK-091",
+      "company": "Cloudbeds",
+      "title": "Customer Support & Onboarding Specialist - Accounting",
+      "job_url": "https://pa.linkedin.com/jobs/view/customer-support-onboarding-specialist-accounting-at-cloudbeds-4490307638",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 172,
+      "job_id": "PK-092",
+      "company": "Cloudbeds",
+      "title": "Customer Support & Onboarding Specialist - Accounting",
+      "job_url": "https://gt.linkedin.com/jobs/view/customer-support-onboarding-specialist-accounting-at-cloudbeds-4490314484",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 173,
+      "job_id": "PK-093",
+      "company": "Cloudbeds",
+      "title": "Customer Support & Onboarding Specialist - Accounting",
+      "job_url": "https://ar.linkedin.com/jobs/view/customer-support-onboarding-specialist-accounting-at-cloudbeds-4490301913",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 174,
+      "job_id": "PK-230",
+      "company": "PRIMEDIA Network, Inc.",
+      "title": "Network Engineer / Telecommunications Specialist / Engineer",
+      "job_url": "https://bh.linkedin.com/jobs/view/network-engineer-telecommunications-specialist-engineer-at-primedia-network-inc-4490302476",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Bahrain).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 175,
+      "job_id": "PK-135",
+      "company": "Honeywell Technologies",
+      "title": "Advanced Cyber Sec Archt/Engr(m/f/d)",
+      "job_url": "https://cz.linkedin.com/jobs/view/advanced-cyber-sec-archt-engr-m-f-d-at-honeywell-technologies-4490318201",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Czech Republic).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 176,
+      "job_id": "PK-268",
+      "company": "Spark - Desenvolvimento e Gestão de Pessoas",
+      "title": "Senior Construction Planner",
+      "job_url": "https://ae.linkedin.com/jobs/view/senior-construction-planner-at-spark-desenvolvimento-e-gest%C3%A3o-de-pessoas-4488289930",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 177,
+      "job_id": "PK-269",
+      "company": "Spark Prospects",
+      "title": "Compensation Analyst | Benefits Coordinator",
+      "job_url": "https://ae.linkedin.com/jobs/view/compensation-analyst-benefits-coordinator-at-spark-prospects-4489081571",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 178,
+      "job_id": "PK-077",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://mk.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490301709",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 179,
+      "job_id": "PK-145",
+      "company": "Instinct Space (YC W25)",
+      "title": "Business Consulting / Strategy Planning",
+      "job_url": "https://ae.linkedin.com/jobs/view/business-consulting-strategy-planning-at-instinct-space-yc-w25-4490315292",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 180,
+      "job_id": "PK-095",
+      "company": "Cognivra",
+      "title": "AI-native Software Engineer",
+      "job_url": "https://dz.linkedin.com/jobs/view/ai-native-software-engineer-at-cognivra-4488298417",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Algeria).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 181,
+      "job_id": "PK-254",
+      "company": "Scopic",
+      "title": "Remote Cybersecurity Consultant",
+      "job_url": "https://vn.linkedin.com/jobs/view/remote-cybersecurity-consultant-at-scopic-4489014307",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Vietnam).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 182,
+      "job_id": "PK-325",
+      "company": "ÇA SE DANSE",
+      "title": "Fraud Risk Analyst / Financial Crime Analyst",
+      "job_url": "https://ae.linkedin.com/jobs/view/fraud-risk-analyst-financial-crime-analyst-at-%C3%A7a-se-danse-4490306696",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 183,
+      "job_id": "PK-280",
+      "company": "Talentia Consulting",
+      "title": "[Remote] OutSystems Technical Leads/Senior (contractor basis)",
+      "job_url": "https://vn.linkedin.com/jobs/view/remote-outsystems-technical-leads-senior-contractor-basis-at-talentia-consulting-4489067791",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Vietnam).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 184,
+      "job_id": "PK-113",
+      "company": "Employment Hero",
+      "title": "Fullstack Engineer (Remote, VietNam)",
+      "job_url": "https://vn.linkedin.com/jobs/view/fullstack-engineer-remote-vietnam-at-employment-hero-4490085649",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Vietnam).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 185,
+      "job_id": "PK-099",
+      "company": "Cross-border Talent Bridge",
+      "title": "Project Control Manage",
+      "job_url": "https://ae.linkedin.com/jobs/view/project-control-manage-at-cross-border-talent-bridge-4488505291",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 186,
+      "job_id": "PK-196",
+      "company": "Mirantis",
+      "title": "Senior DevOps Engineer, OpenStack Team",
+      "job_url": "https://ua.linkedin.com/jobs/view/senior-devops-engineer-openstack-team-at-mirantis-4490302751",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Ukraine).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 187,
+      "job_id": "PK-058",
+      "company": "Braintrust",
+      "title": "Thermal & CFD Simulation Engineer",
+      "job_url": "https://tr.linkedin.com/jobs/view/thermal-cfd-simulation-engineer-at-braintrust-4490092416",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 188,
+      "job_id": "PK-059",
+      "company": "Braintrust",
+      "title": "Thermal & CFD Simulation Engineer",
+      "job_url": "https://id.linkedin.com/jobs/view/thermal-cfd-simulation-engineer-at-braintrust-4490074958",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 189,
+      "job_id": "PK-078",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://md.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490301710",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 190,
+      "job_id": "PK-201",
+      "company": "Neo Group",
+      "title": "CRM Product Bonus Manager",
+      "job_url": "https://ge.linkedin.com/jobs/view/crm-product-bonus-manager-at-neo-group-4490098867",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 191,
+      "job_id": "PK-202",
+      "company": "Neo Group",
+      "title": "CRM Product Bonus Manager",
+      "job_url": "https://uz.linkedin.com/jobs/view/crm-product-bonus-manager-at-neo-group-4490307540",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 192,
+      "job_id": "PK-203",
+      "company": "Neo Group",
+      "title": "CRM Product Bonus Manager",
+      "job_url": "https://kz.linkedin.com/jobs/view/crm-product-bonus-manager-at-neo-group-4490305739",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 193,
+      "job_id": "PK-204",
+      "company": "Neo Group",
+      "title": "CRM Product Bonus Manager",
+      "job_url": "https://rs.linkedin.com/jobs/view/crm-product-bonus-manager-at-neo-group-4490098869",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 194,
+      "job_id": "PK-079",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://mt.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490096953",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 195,
+      "job_id": "PK-124",
+      "company": "GALULA CONSULTING",
+      "title": "Consultant(e) Oracle OIC Technique / Fonctionnel AP-AR (TMA)",
+      "job_url": "https://ma.linkedin.com/jobs/view/consultant-e-oracle-oic-technique-fonctionnel-ap-ar-tma-at-galula-consulting-4488509097",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Morocco).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 196,
+      "job_id": "PK-080",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://hu.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490300694",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 197,
+      "job_id": "PK-081",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://cy.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490301725",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 198,
+      "job_id": "PK-126",
+      "company": "GirdharTech",
+      "title": "Business Development Executive / Sales Consultant (Tech Services)",
+      "job_url": "https://no.linkedin.com/jobs/view/business-development-executive-sales-consultant-tech-services-at-girdhartech-4490315223",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 199,
+      "job_id": "PK-276",
+      "company": "SupportYourApp",
+      "title": "(English C1) L1 Technical Support Consultant (remote, global)",
+      "job_url": "https://tn.linkedin.com/jobs/view/english-c1-l1-technical-support-consultant-remote-global-at-supportyourapp-4490308466",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (support).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 200,
+      "job_id": "PK-082",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://ie.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490303693",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 201,
+      "job_id": "PK-083",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://hr.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490319030",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 202,
+      "job_id": "PK-274",
+      "company": "SUCHAN PTY LTD",
+      "title": "CIVIL ENGINEER - Estimator",
+      "job_url": "https://np.linkedin.com/jobs/view/civil-engineer-estimator-at-suchan-pty-ltd-4489097472",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 203,
+      "job_id": "PK-084",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://bg.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490316201",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 204,
+      "job_id": "PK-085",
+      "company": "Cast AI",
+      "title": "Senior Software Engineer | AI Agents & Cloud Platform (Cast Pilot team)",
+      "job_url": "https://si.linkedin.com/jobs/view/senior-software-engineer-ai-agents-cloud-platform-cast-pilot-team-at-cast-ai-4490306602",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (EU list only).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 205,
+      "job_id": "PK-277",
+      "company": "SupportYourApp",
+      "title": "(English C1) L1 Technical Support Consultant (remote, global)",
+      "job_url": "https://tn.linkedin.com/jobs/view/english-c1-l1-technical-support-consultant-remote-global-at-supportyourapp-4490302669",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (support).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 206,
+      "job_id": "PK-278",
+      "company": "SupportYourApp",
+      "title": "(English C1) L1 Technical Support Consultant (remote, global)",
+      "job_url": "https://tn.linkedin.com/jobs/view/english-c1-l1-technical-support-consultant-remote-global-at-supportyourapp-4490305637",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (support).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 207,
+      "job_id": "PK-175",
+      "company": "Liamgo Mobile App",
+      "title": "Senior Project Coordinator",
+      "job_url": "https://ae.linkedin.com/jobs/view/senior-project-coordinator-at-liamgo-mobile-app-4488286967",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 208,
+      "job_id": "PK-194",
+      "company": "Mighty Master Marketing",
+      "title": "Civil / Structural Engineer",
+      "job_url": "https://ae.linkedin.com/jobs/view/civil-structural-engineer-at-mighty-master-marketing-4488292620",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 209,
+      "job_id": "PK-019",
+      "company": "AI Ethics Research Institute",
+      "title": "Co-Founder -Technology, Investments and Strategic Partnerships",
+      "job_url": "https://za.linkedin.com/jobs/view/co-founder-technology-investments-and-strategic-partnerships-at-ai-ethics-research-institute-4488281832",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not an engineering job (co-founder).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 210,
+      "job_id": "PK-289",
+      "company": "Tigernix",
+      "title": "Senior DevOps Engineer",
+      "job_url": "https://lk.linkedin.com/jobs/view/senior-devops-engineer-at-tigernix-4489097123",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Sri Lanka).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 211,
+      "job_id": "PK-141",
+      "company": "Improving South America",
+      "title": "Senior Software Engineer – AI / Python",
+      "job_url": "https://cr.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-ai-python-at-improving-south-america-4489079239",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Costa Rica).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 212,
+      "job_id": "PK-253",
+      "company": "Schring Consulting",
+      "title": "Network Engineer",
+      "job_url": "https://cr.linkedin.com/jobs/view/network-engineer-at-schring-consulting-4490086155",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Costa Rica).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 213,
+      "job_id": "PK-142",
+      "company": "Improving South America",
+      "title": "Sr. QA Automation Engineer",
+      "job_url": "https://cr.linkedin.com/jobs/view/sr-qa-automation-engineer-at-improving-south-america-4489074742",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Costa Rica).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 214,
+      "job_id": "PK-323",
+      "company": "Yedda.AI",
+      "title": "Customer Services Officer (Remote/ Open for 2nd job)",
+      "job_url": "https://th.linkedin.com/jobs/view/customer-services-officer-remote-open-for-2nd-job-at-yedda-ai-4489068410",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 215,
+      "job_id": "PK-060",
+      "company": "Braintrust",
+      "title": "Thermal & CFD Simulation Engineer",
+      "job_url": "https://eg.linkedin.com/jobs/view/thermal-cfd-simulation-engineer-at-braintrust-4490089468",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 216,
+      "job_id": "PK-048",
+      "company": "BairesDev",
+      "title": "QA Automation/SDET + Java Technical Leader - Trabajo Remoto",
+      "job_url": "https://uy.linkedin.com/jobs/view/qa-automation-sdet-%2B-java-technical-leader-trabajo-remoto-at-bairesdev-4489026763",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Uruguay).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 217,
+      "job_id": "PK-046",
+      "company": "BairesDev",
+      "title": "FullStack Java + React Technical Leader - Trabajo Remoto",
+      "job_url": "https://uy.linkedin.com/jobs/view/fullstack-java-%2B-react-technical-leader-trabajo-remoto-at-bairesdev-4489026774",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Uruguay).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 218,
+      "job_id": "PK-017",
+      "company": "Adept Advisory",
+      "title": "NetSuite Consultant",
+      "job_url": "https://za.linkedin.com/jobs/view/netsuite-consultant-at-adept-advisory-4488275911",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering (functional consultant).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 219,
+      "job_id": "PK-061",
+      "company": "Braintrust",
+      "title": "Thermal & CFD Simulation Engineer",
+      "job_url": "https://bd.linkedin.com/jobs/view/thermal-cfd-simulation-engineer-at-braintrust-4490079847",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 220,
+      "job_id": "PK-062",
+      "company": "Braintrust",
+      "title": "Thermal & CFD Simulation Engineer",
+      "job_url": "https://ng.linkedin.com/jobs/view/thermal-cfd-simulation-engineer-at-braintrust-4490095202",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 221,
+      "job_id": "PK-040",
+      "company": "Atlassian",
+      "title": "Senior Solution Consultant - Japan",
+      "job_url": "https://jp.linkedin.com/jobs/view/senior-solution-consultant-japan-at-atlassian-4484793968",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 222,
+      "job_id": "PK-183",
+      "company": "Meritensa",
+      "title": "Senior Copywriter",
+      "job_url": "https://am.linkedin.com/jobs/view/senior-copywriter-at-meritensa-4489081206",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 223,
+      "job_id": "PK-153",
+      "company": "Joblet-AI",
+      "title": "Cybersecurity Research Participant (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/cybersecurity-research-participant-remote-at-joblet-ai-4489061725",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 224,
+      "job_id": "PK-152",
+      "company": "Joblet-AI",
+      "title": "Consulting AI Evaluator (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/consulting-ai-evaluator-remote-at-joblet-ai-4489069650",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 225,
+      "job_id": "PK-151",
+      "company": "Joblet-AI",
+      "title": "Civil Litigation Attorney (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/civil-litigation-attorney-remote-at-joblet-ai-4489059885",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 226,
+      "job_id": "PK-162",
+      "company": "Joblet-AI",
+      "title": "Senior Claims Investigator (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/senior-claims-investigator-remote-at-joblet-ai-4489062744",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 227,
+      "job_id": "PK-150",
+      "company": "Joblet-AI",
+      "title": "CFD Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/cfd-engineer-remote-at-joblet-ai-4489078146",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not software engineering (CFD).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 228,
+      "job_id": "PK-149",
+      "company": "Joblet-AI",
+      "title": "Backend Software Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/backend-software-engineer-remote-at-joblet-ai-4489063723",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 229,
+      "job_id": "PK-160",
+      "company": "Joblet-AI",
+      "title": "Scientific Computing Specialist (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/scientific-computing-specialist-remote-at-joblet-ai-4489072613",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 230,
+      "job_id": "PK-283",
+      "company": "Tauron Polska Energia S.A.",
+      "title": "Network Architect",
+      "job_url": "https://ae.linkedin.com/jobs/view/network-architect-at-tauron-polska-energia-s-a-4488275748",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 231,
+      "job_id": "PK-157",
+      "company": "Joblet-AI",
+      "title": "JavaScript Full-Stack Developer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/javascript-full-stack-developer-remote-at-joblet-ai-4489061760",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 232,
+      "job_id": "PK-158",
+      "company": "Joblet-AI",
+      "title": "Python Full-Stack Developer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/python-full-stack-developer-remote-at-joblet-ai-4489074526",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 233,
+      "job_id": "PK-155",
+      "company": "Joblet-AI",
+      "title": "Fullstack Software Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4489067646",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 234,
+      "job_id": "PK-156",
+      "company": "Joblet-AI",
+      "title": "Fullstack Software Engineer (Remote)",
+      "job_url": "https://ae.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4489057906",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (UAE); gig platform.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 235,
+      "job_id": "PK-178",
+      "company": "Lucid Bot",
+      "title": "Implementador de Chatbots",
+      "job_url": "https://ve.linkedin.com/jobs/view/implementador-de-chatbots-at-lucid-bot-4490071727",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Venezuela).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 236,
+      "job_id": "PK-047",
+      "company": "BairesDev",
+      "title": "Part-time Senior Copywriter (B2B Tech) - Remote Work",
+      "job_url": "https://ec.linkedin.com/jobs/view/part-time-senior-copywriter-b2b-tech-remote-work-at-bairesdev-4489020688",
+      "saved_date": "2026-11-12",
+      "source_notes": "Not engineering.",
+      "saved_description": ""
+    },
+    {
+      "original_row": 237,
+      "job_id": "PK-044",
+      "company": "BairesDev",
+      "title": "Data Analyst (Python) - Remote Work",
+      "job_url": "https://ec.linkedin.com/jobs/view/data-analyst-python-remote-work-at-bairesdev-4489041090",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Ecuador).",
+      "saved_description": ""
+    },
+    {
+      "original_row": 238,
+      "job_id": "PK-164",
+      "company": "Kashio",
+      "title": "Senior DevOps Engineer",
+      "job_url": "https://ec.linkedin.com/jobs/view/senior-devops-engineer-at-kashio-4488252431",
+      "saved_date": "2026-11-12",
+      "source_notes": "Wrong country (Ecuador).",
+      "saved_description": ""
+    }
+  ]
+}
